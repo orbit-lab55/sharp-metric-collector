@@ -1,0 +1,13 @@
+# orbit-lab55 local ignores (9989e8)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.coverage
+*.log
+coverage.xml
+.ruff_cache/
