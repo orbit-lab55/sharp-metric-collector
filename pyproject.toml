@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sharp-metric-collector"
+version = "0.8.1"
+description = "Lightweight Python CLI utility (9989e8) for metric collector with clean stdout formatting."
+authors = [{ name = "orbit-lab55" }]
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.scripts]
+metric-collector = "metric_collector.cli:main"
